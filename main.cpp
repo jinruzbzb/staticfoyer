@@ -34,18 +34,34 @@ void sort_small() {
     (void)values[0];
 }
 
+void absolute_diff() {
+    int a = 41, b = 90;
+    int diff = (a > b) ? (a - b) : (b - a);
+    (void)diff;
+}
+
+void square_value() {
+    int x = 12;
+    int square = x * x;
+    (void)square;
+}
+
 extern "C" int eager_maple();
-extern "C" void cobalt_hollow();
-extern "C" void bright_grove();
-extern "C" void radiant_marble();
+extern "C" void lucid_hollow();
+extern "C" void brisk_cove();
+extern "C" void gentle_fjord();
+extern "C" void lucid_canyon();
 
 int main() {
     is_even();
     bit_flip();
     average_values();
     sort_small();
-    cobalt_hollow();
-    bright_grove();
-    radiant_marble();
+    absolute_diff();
+    square_value();
+    lucid_hollow();
+    brisk_cove();
+    gentle_fjord();
+    lucid_canyon();
     return eager_maple();
 }
